@@ -35,6 +35,47 @@ export function App() {
         <Outline.ChevronDownIcon className="size-6 text-default-half-contrast" />
         <div className="h-[max(24rem,50dvh)]" />
         <div className="text-center text-5xl md:text-6xl font-medium">
+          {Lang.match({ en: "Retrocompatible with your wallet", zh: "与您的钱包向后兼容", hi: "आपके वॉलेट के साथ रेट्रोकंपैटिबल", es: "Retrocompatible con tu billetera", ar: "متوافق مع الإصدارات السابقة مع محفظتك", fr: "Rétrocompatible avec votre portefeuille", de: "Rückwärtskompatibel mit Ihrer Wallet", ru: "Обратно совместимо с вашим кошельком", pt: "Retrocompatível com a sua carteira", ja: "あなたのウォレットと後方互換性あり", pa: "ਤੁਹਾਡੇ ਵਾਲਿਟ ਨਾਲ ਰੀਟ੍ਰੋਕੰਪੈਟੀਬਲ", bn: "আপনার ওয়ালেটের সাথে রেট্রোকম্প্যাটিবল", id: "Retrokompatibel dengan dompet Anda", ur: "آپ کے والیٹ کے ساتھ ریٹروکمپیٹیبل", ms: "Retroserasi dengan dompet anda", it: "Retrocompatibile con il tuo portafoglio", tr: "Cüzdanınızla geriye dönük uyumlu", ta: "உங்கள் வாலட்டுடன் பின்னோக்கிய இணக்கமானது", te: "మీ వాలెట్‌తో రిట్రోకంపాటిబుల్", ko: "귀하의 지갑과 하위 호환", vi: "Tương thích ngược với ví của bạn", pl: "Wstecznie kompatybilny z Twoim portfelem", ro: "Retrocompatibil cu portofelul tău", nl: "Achterwaarts compatibel met uw wallet", el: "Συμβατό προς τα πίσω με το πορτοφόλι σας", th: "เข้ากันได้ย้อนหลังกับกระเป๋าเงินของคุณ", cs: "Zpětně kompatibilní s vaší peněženkou", hu: "Visszafelé kompatibilis a pénztárcájával", sv: "Bakåtkompatibel med din plånbok", da: "Bagudkompatibel med din tegnebog" })}
+        </div>
+        <div className="h-4" />
+        <div className="text-center text-default-contrast text-xl md:text-2xl">
+          {Lang.match({ en: "Retrocompatible with Ethereum and Solana wallet signatures", zh: "与以太坊和Solana钱包签名向后兼容", hi: "एथेरियम और सोलाना वॉलेट सिग्नेचर के साथ रेट्रोकंपैटिबल", es: "Retrocompatible con las firmas de billetera de Ethereum y Solana", ar: "متوافق مع الإصدارات السابقة مع توقيعات محفظة إيثريوم وسولانا", fr: "Rétrocompatible avec les signatures de portefeuille Ethereum et Solana", de: "Rückwärtskompatibel mit Ethereum- und Solana-Wallet-Signaturen", ru: "Обратно совместим с подписями кошельков Ethereum и Solana", pt: "Retrocompatível com assinaturas de carteira Ethereum e Solana", ja: "EthereumとSolanaのウォレット署名と後方互換性あり", pa: "ਐਥੀਰੀਅਮ ਅਤੇ ਸੋਲਾਨਾ ਵਾਲਿਟ ਦਸਤਖਤਾਂ ਨਾਲ ਰੈਟਰੋਕੰਪੈਟੀਬਲ", bn: "ইথেরিয়াম এবং সোলানা ওয়ালেট স্বাক্ষরের সাথে রেট্রোকম্প্যাটিবল", id: "Retrokompatibel dengan tanda tangan dompet Ethereum dan Solana", ur: "ایتھیریم اور سولانا والیٹ دستخطوں کے ساتھ ریٹرو کمپیٹیبل", ms: "Retrokompatibel dengan tandatangan dompet Ethereum dan Solana", it: "Retrocompatibile con le firme del portafoglio Ethereum e Solana", tr: "Ethereum ve Solana cüzdan imzalarıyla geriye dönük uyumlu", ta: "எத்தீரியம் மற்றும் சோலானா வாலட் கையொப்பங்களுடன் பின்னோக்கி இணக்கமானது", te: "ఎథీరియం మరియు సోలానా వాలెట్ సంతకాలతో రెట్రోకంపాటిబుల్", ko: "이더리움 및 솔라나 지갑 서명과 하위 호환", vi: "Tương thích ngược với chữ ký ví Ethereum và Solana", pl: "Kompatybilny wstecz z podpisami portfela Ethereum i Solana", ro: "Retrocompatibil cu semnăturile portofelului Ethereum și Solana", nl: "Achterwaarts compatibel met Ethereum- en Solana-portemonneehandtekeningen", el: "Συμβατό προς τα πίσω με υπογραφές πορτοφολιού Ethereum και Solana", th: "เข้ากันได้ย้อนหลังกับลายเซ็นกระเป๋าเงิน Ethereum และ Solana", cs: "Zpětně kompatibilní s podpisy peněženek Ethereum a Solana", hu: "Visszafelé kompatibilis az Ethereum és Solana tárca-aláírásokkal", sv: "Bakåtkompatibel med Ethereum- och Solana-plånbokssignaturer", da: "Bagudkompatibel med Ethereum- og Solana-tegnebogssignaturer" })}
+        </div>
+        <div className="h-16" />
+        <div className="grid gap-4 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+          <div className="bg-default-contrast p-6 rounded-xl">
+            <div className="text-lg md:text-xl text-center">
+              MetaMask
+            </div>
+          </div>
+          <div className="bg-default-contrast p-6 rounded-xl">
+            <div className="text-lg md:text-xl text-center">
+              Trust Wallet
+            </div>
+          </div>
+          <div className="bg-default-contrast p-6 rounded-xl">
+            <div className="text-lg md:text-xl text-center">
+              Phantom
+            </div>
+          </div>
+          <div className="bg-default-contrast p-6 rounded-xl">
+            <div className="text-lg md:text-xl text-center">
+              Ledger
+            </div>
+          </div>
+          <div className="bg-default-contrast p-6 rounded-xl">
+            <div className="text-lg md:text-xl text-center">
+              Trezor
+            </div>
+          </div>
+          <div className="bg-default-contrast p-6 rounded-xl">
+            <div className="text-lg md:text-xl text-center">
+              {Lang.match({ en: "Your current wallet", zh: "您当前的钱包", hi: "आपका वर्तमान वॉलेट", es: "Tu billetera actual", ar: "محفظتك الحالية", fr: "Votre portefeuille actuel", de: "Ihre aktuelle Wallet", ru: "Ваш текущий кошелёк", pt: "Sua carteira atual", ja: "あなたの現在のウォレット", pa: "ਤੁਹਾਡਾ ਮੌਜੂਦਾ ਵਾਲਿਟ", bn: "আপনার বর্তমান ওয়ালেট", id: "Dompet Anda saat ini", ur: "آپ کا موجودہ والیٹ", ms: "Dompet semasa anda", it: "Il tuo portafoglio attuale", tr: "Mevcut cüzdanınız", ta: "உங்கள் தற்போதைய வாலட்", te: "మీ ప్రస్తుత వాలెట్", ko: "귀하의 현재 지갑", vi: "Ví hiện tại của bạn", pl: "Twój obecny portfel", ro: "Portofelul tău curent", nl: "Je huidige portemonnee", el: "Το τρέχον πορτοφόλι σας", th: "กระเป๋าเงินปัจจุบันของคุณ", cs: "Vaše aktuální peněženka", hu: "Az aktuális pénztárcád", sv: "Din nuvarande plånbok", da: "Din nuværende tegnebog" })}
+            </div>
+          </div>
+        </div>
+        <div className="h-[max(24rem,50dvh)]" />
+        <div className="text-center text-5xl md:text-6xl font-medium">
           {Lang.match({ en: "Contracts in WebAssembly", zh: "WebAssembly 智能合约", hi: "WebAssembly में कॉन्ट्रैक्ट्स", es: "Contratos en WebAssembly", ar: "العقود في WebAssembly", fr: "Contrats en WebAssembly", de: "Verträge in WebAssembly", ru: "Контракты в WebAssembly", pt: "Contratos em WebAssembly", ja: "WebAssembly のコントラクト", pa: "WebAssembly ਵਿੱਚ ਠੇਕੇ", bn: "WebAssembly এ চুক্তি", id: "Kontrak di WebAssembly", ur: "WebAssembly میں معاہدے", ms: "Kontrak dalam WebAssembly", it: "Contratti in WebAssembly", tr: "WebAssembly'de Sözleşmeler", ta: "WebAssembly இல் ஒப்பந்தங்கள்", te: "WebAssemblyలో ఒప్పందాలు", ko: "WebAssembly의 계약", vi: "Hợp đồng trong WebAssembly", pl: "Kontrakty w WebAssembly", ro: "Contracte în WebAssembly", nl: "Contracten in WebAssembly", el: "Συμβόλαια σε WebAssembly", th: "สัญญาใน WebAssembly", cs: "Smlouvy ve WebAssembly", hu: "Szerződések WebAssembly-ben", sv: "Kontrakt i WebAssembly", da: "Kontrakter i WebAssembly", })}
         </div>
         <div className="h-4" />
@@ -152,7 +193,7 @@ pub extern "C" fn add() -> bigints::BigIntRef {
         </div>
         <div className="h-16" />
         <div className="grid gap-4 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl">
               secp256k1.wasm
             </div>
@@ -161,7 +202,7 @@ pub extern "C" fn add() -> bigints::BigIntRef {
               Bitcoin, Ethereum
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl">
               ed25519.wasm
             </div>
@@ -170,7 +211,7 @@ pub extern "C" fn add() -> bigints::BigIntRef {
               Solana, Signal, Tor
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl">
               secp256r1.wasm
             </div>
@@ -179,7 +220,7 @@ pub extern "C" fn add() -> bigints::BigIntRef {
               Passkeys, Hyperledger
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl">
               mldsa44.wasm
             </div>
@@ -190,7 +231,7 @@ pub extern "C" fn add() -> bigints::BigIntRef {
               })}
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl">
               schnorr.wasm
             </div>
@@ -201,7 +242,7 @@ pub extern "C" fn add() -> bigints::BigIntRef {
               })}
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl">
               custom.wasm
             </div>
@@ -304,72 +345,72 @@ pub extern "C" fn add() -> bigints::BigIntRef {
         </div>
         <div className="h-32" />
         <div className="grid gap-4 grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               WebAssembly
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               WebSocket
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               HTTP
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               TypeScript
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               Workers
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               AssemblyScript
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               BigInt
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               OPFS
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               SHA-256
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               Ed25519
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               IndexedDB
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               Base64
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               JSON-RPC
             </div>
           </div>
-          <div className="bg-default-contrast p-4 rounded-xl">
+          <div className="bg-default-contrast p-6 rounded-xl">
             <div className="text-lg md:text-xl text-center">
               SQLite
             </div>
