@@ -1,4 +1,4 @@
-// deno-lint-ignore-file no-unused-vars no-process-global
+// deno-lint-ignore-file no-process-global
 
 /// <reference lib="dom" />
 
@@ -6,11 +6,15 @@ import "@hazae41/symbol-dispose-polyfill";
 
 import "@hazae41/disposable-stack-polyfill";
 
+import "@hazae41/request-idle-callback-polyfill";
+
 import { dirs, Lang } from "@/libs/lang/mod.ts";
 import { App } from "@/mods/app/mod.tsx";
+import { PathProvider, useHashPath } from "@hazae41/chemin";
 import { immutable } from "@hazae41/immutable";
+import { ClientProvider, useClient } from "@hazae41/react-client-context";
 import { Rewind } from "@hazae41/rewind";
-import React, { ReactNode, useEffect, useState } from "react";
+import React, { ReactNode, useEffect } from "react";
 import { hydrateRoot } from "react-dom/client";
 
 React;
@@ -25,17 +29,17 @@ async function register() {
       return
     if (installing == null)
       return
+    if (installing.scriptURL === active.scriptURL)
+      return
 
-    installing.addEventListener("statechange", async () => {
+    installing.addEventListener("statechange", () => {
       if (installing.state !== "activated")
         return
 
       if (process.env.NODE_ENV !== "production")
         return
 
-      await Promise.resolve()
-
-      alert(Lang.match({ en: `An update of ${location.host} has been installed. Please refresh the page to use the new version.`, zh: `已安装 ${location.host} 的更新。请刷新页面以使用新版本。`, hi: `${location.host} का एक अपडेट इंस्टॉल हो गया है। कृपया नए संस्करण का उपयोग करने के लिए पृष्ठ को रिफ्रेश करें।`, es: `Se ha instalado una actualización de ${location.host}. Por favor, actualice la página para usar la nueva versión.`, ar: `تم تثبيت تحديث لـ ${location.host}. يرجى تحديث الصفحة لاستخدام الإصدار الجديد.`, fr: `Une mise à jour de ${location.host} a été installée. Veuillez rafraîchir la page pour utiliser la nouvelle version.`, de: `Ein Update von ${location.host} wurde installiert. Bitte aktualisieren Sie die Seite, um die neue Version zu verwenden.`, ru: `Обновление для ${location.host} было установлено. Пожалуйста, обновите страницу, чтобы использовать новую версию.`, pt: `Uma atualização de ${location.host} foi instalada. Por favor, atualize a página para usar a nova versão.`, ja: `${location.host} のアップデートがインストールされました。新しいバージョンを使用するには、ページを更新してください。`, pa: `${location.host} ਦਾ ਇੱਕ ਅੱਪਡੇਟ ਇੰਸਟਾਲ ਹੋ ਗਿਆ ਹੈ। कृपया नए संस्करण का उपयोग करने के लिए पृष्ठ को रिफ्रेश करें।`, bn: `${location.host} এর একটি আপডেট ইনস্টল করা হয়েছে। নতুন সংস্করণ ব্যবহার করতে कृपया पृष्ठ को रिफ्रेश करें।`, id: `Pembaruan dari ${location.host} telah diinstal. Harap segarkan halaman untuk menggunakan versi baru.`, ur: `کے لیے ایک اپ ڈیٹ ${location.host} انسٹال ہو گیا ہے۔ نئے ورژن کو استعمال کرنے کے لیے صفحہ کو ریفریش کریں۔`, ms: `Kemas kini untuk ${location.host} telah dipasang. Sila segarkan halaman untuk menggunakan versi baru.`, it: `Un aggiornamento per ${location.host} è stato installato. Per favore, aggiorna la pagina per usare la nuova versione.`, tr: `${location.host} için bir güncelleme yüklendi. Yeni sürümü kullanmak için lütfen sayfayı yenileyin.`, ta: `${location.host} க்கான ஒரு புதுப்பிப்பு நிறுவப்பட்டுள்ளது. புதிய பதிப்பைப் பயன்படுத்த பக்கத்தை புதுப்பிக்கவும்.`, te: `${location.host} కోసం ఒక అప్‌డేట్ ఇన్‌స్టాల్ చేయబడింది. కొత్త వెర్షన్‌ను ఉపయోగించడానికి దయచేసి పేజీని రిఫ్రెష్ చేయండి.`, ko: `${location.host}의 업데이트가 설치되었습니다. 새 버전을 사용하려면 페이지를 새로 고치세요.`, vi: `Một bản cập nhật của ${location.host} đã được cài đặt. Vui lòng làm mới trang để sử dụng phiên bản mới.`, pl: `Aktualizacja ${location.host} została zainstalowana. Odśwież stronę, aby użyć nowej wersji.`, ro: `O actualizare pentru ${location.host} a fost instalată. Vă rugăm să reîmprospătați pagina pentru a utiliza noua versiune.`, nl: `Er is een update van ${location.host} geïnstalleerd. Vernieuw de pagina om de nieuwe versie te gebruiken.`, el: `Μια ενημέρωση για το ${location.host} έχει εγκατασταθεί. Παρακαλώ ανανεώστε τη σελίδα για να χρησιμοποιήσετε τη νέα έκδοση.`, th: `มีการติดตั้งการอัปเดตของ ${location.host} กรุณารีเฟรชหน้าเพื่อใช้เวอร์ชันใหม่`, cs: `Aktualizace pro ${location.host} byla nainstalována. Obnovte prosím stránku pro použití nové verze.`, hu: `Elérhető egy frissítés a ${location.host} számára. Kérem, frissítse az oldalt az új verzió használatához.`, sv: `En uppdatering av ${location.host} har installerats. Vänligen uppdatera sidan för att använda den nya versionen.`, da: `En opdatering af ${location.host} er blevet installeret. Opdater venligst siden for at bruge den nye version.` }))
+      location.reload()
     }, { passive: true })
 
     console.debug("A new service worker is being installed")
@@ -48,8 +52,11 @@ async function register() {
 
   return await update()
 }
+
 function Body() {
-  const [client, setClient] = useState(false)
+  const client = useClient()
+
+  const path = useHashPath()
 
   useEffect(() => {
     const lang = Lang.get()
@@ -57,14 +64,21 @@ function Body() {
     document.documentElement.lang = lang
     document.documentElement.dir = dirs[lang]
 
-    setClient(true)
+    return
   }, [])
 
   useEffect(() => {
     register().then(console.log).catch(console.error)
   }, [])
 
-  return <App />
+  return <ClientProvider value={client}>
+    <PathProvider value={path}>
+      <div className="h-full w-full overflow-y-auto opacity-0 data-[client=true]:opacity-100 data-[client=true]:animate-opacity-in"
+        data-client={client}>
+        <App />
+      </div>
+    </PathProvider>
+  </ClientProvider>
 }
 
 // @ts-ignore: process not found
