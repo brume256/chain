@@ -23,7 +23,7 @@ export function App() {
   return <div className="h-full w-full flex flex-col overflow-y-scroll animate-opacity-in text-pretty">
     <div className="p-safe">
       <div className="p-12 flex-none flex flex-col items-center">
-        <div className="h-[30dvh]" />
+        <div className="h-[40dvh]" />
         <div className="text-center text-5xl md:text-6xl font-medium">
           {Lang.match({ en: "A new kind of blockchain", zh: "一种新型的区块链", hi: "एक नए प्रकार का ब्लॉकचेन", es: "Un nuevo tipo de blockchain", ar: "نوع جديد من البلوك تشين", fr: "Un nouveau type de blockchain", de: "Eine neue Art von Blockchain", ru: "Новый вид блокчейна", pt: "Um novo tipo de blockchain", ja: "新しい種類のブロックチェーン", pa: "ਇੱਕ ਨਵੀਂ ਕਿਸਮ ਦਾ ਬਲਾਕਚੈਨ", bn: "একটি নতুন ধরনের ব্লকচেইন", id: "Jenis blockchain baru", ur: "بلاک چین کی ایک نئی قسم", ms: "Jenis blockchain baharu", it: "Un nuovo tipo di blockchain", tr: "Yeni bir tür blockchain", ta: "ஒரு புதிய வகையான பிளாக்செயின்", te: "ఒక కొత్త రకం బ్లాక్‌చెయిన్", ko: "새로운 종류의 블록체인", vi: "Một loại blockchain mới", pl: "Nowy rodzaj blockchain", ro: "Un nou tip de blockchain", nl: "Een nieuw soort blockchain", el: "Ένα νέο είδος blockchain", th: "บล็อกเชนชนิดใหม่", cs: "Nový druh blockchainu", hu: "Egy újfajta blokklánc", sv: "En ny sorts blockchain", da: "En ny slags blockchain" })}
         </div>
